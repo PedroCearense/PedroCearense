@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="200" viewBox="0 0 840 200">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#131922" />
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff" />
+      <stop offset="100%" stop-color="#3fb950" />
+    </linearGradient>
+    <radialGradient id="nodeGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect x="1" y="1" width="838" height="198" rx="14" fill="url(#bg)" stroke="#30363d" stroke-width="1" />
+
+  <g transform="translate(565, 28)" fill="#30363d">
+    <circle cx="0" cy="0" r="1.2" /><circle cx="32" cy="0" r="1.2" /><circle cx="64" cy="0" r="1.2" /><circle cx="96" cy="0" r="1.2" /><circle cx="128" cy="0" r="1.2" /><circle cx="160" cy="0" r="1.2" /><circle cx="192" cy="0" r="1.2" /><circle cx="224" cy="0" r="1.2" />
+    <circle cx="0" cy="36" r="1.2" /><circle cx="32" cy="36" r="1.2" /><circle cx="64" cy="36" r="1.2" /><circle cx="96" cy="36" r="1.2" /><circle cx="128" cy="36" r="1.2" /><circle cx="160" cy="36" r="1.2" /><circle cx="192" cy="36" r="1.2" /><circle cx="224" cy="36" r="1.2" />
+    <circle cx="0" cy="72" r="1.2" /><circle cx="32" cy="72" r="1.2" /><circle cx="64" cy="72" r="1.2" /><circle cx="96" cy="72" r="1.2" /><circle cx="128" cy="72" r="1.2" /><circle cx="160" cy="72" r="1.2" /><circle cx="192" cy="72" r="1.2" /><circle cx="224" cy="72" r="1.2" />
+    <circle cx="0" cy="108" r="1.2" /><circle cx="32" cy="108" r="1.2" /><circle cx="64" cy="108" r="1.2" /><circle cx="96" cy="108" r="1.2" /><circle cx="128" cy="108" r="1.2" /><circle cx="160" cy="108" r="1.2" /><circle cx="192" cy="108" r="1.2" /><circle cx="224" cy="108" r="1.2" />
+    <circle cx="0" cy="144" r="1.2" /><circle cx="32" cy="144" r="1.2" /><circle cx="64" cy="144" r="1.2" /><circle cx="96" cy="144" r="1.2" /><circle cx="128" cy="144" r="1.2" /><circle cx="160" cy="144" r="1.2" /><circle cx="192" cy="144" r="1.2" /><circle cx="224" cy="144" r="1.2" />
+  </g>
+
+  <g transform="translate(680, 100)">
+    <circle cx="0" cy="0" r="76" fill="url(#nodeGlow)" />
+    <circle cx="0" cy="0" r="64" fill="none" stroke="#30363d" stroke-width="1" stroke-dasharray="4 6" />
+    <circle cx="0" cy="0" r="38" fill="none" stroke="#58a6ff" stroke-opacity="0.35" stroke-width="1" />
+
+    <line x1="-64" y1="0" x2="-16" y2="0" stroke="#30363d" stroke-width="1" />
+    <line x1="16" y1="0" x2="64" y2="0" stroke="#30363d" stroke-width="1" />
+
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="22s" repeatCount="indefinite" />
+      <circle cx="64" cy="0" r="3.2" fill="#58a6ff" />
+    </g>
+
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="14s" repeatCount="indefinite" />
+      <circle cx="38" cy="0" r="2.8" fill="#3fb950" />
+    </g>
+
+    <rect x="-12" y="-12" width="24" height="24" rx="6" fill="#0d1117" stroke="#58a6ff" stroke-width="1.5" />
+    <circle cx="0" cy="0" r="4" fill="#58a6ff">
+      <animate attributeName="opacity" values="0.45;1;0.45" dur="3s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <g transform="translate(46, 50)">
+    <circle cx="4" cy="0" r="4" fill="#3fb950">
+      <animate attributeName="r" values="4;7.5;4" dur="2.6s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.7;0;0.7" dur="2.6s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="4" cy="0" r="3" fill="#3fb950" />
+    <text x="18" y="4" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.2">ANDROID &amp; SOFTWARE DEVELOPMENT</text>
+  </g>
+
+  <text x="46" y="102" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="38" font-weight="700">Pedro Henrique</text>
+  <text x="46" y="132" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="15">Kotlin • Jetpack Compose • Arquitetura Offline-First</text>
+
+  <rect x="46" y="150" width="124" height="2.5" rx="1.2" fill="url(#lineGrad)" />
+
+  <text x="46" y="176" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">Room / Firestore / Realtime DB / Gradle / NFC</text>
+</svg>
